@@ -1,0 +1,55 @@
+# Debian/Ubuntu
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+Linux port by AI by BENDER (under opencode)
+
+## Main files
+
+- `Fido.ps1`
+- `sign.sh`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/BENDER35/Fido_Port_Linux.git
+cd Fido_Port_Linux
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+PS C:\Projects\Fido> .\Fido.ps1 -Win 10
+No release specified (-Rel). Defaulting to '21H1 (Build 19043.985 - 2021.05)'.
+No edition specified (-Ed). Defaulting to 'Windows 10 Home/Pro'.
+No language specified (-Lang). Defaulting to 'English International'.
+No architecture specified (-Arch). Defaulting to 'x64'.
+Selected: Windows 10 21H1 (Build 19043.985 - 2021.05), Home/Pro, English International, x64
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `BENDER35/Fido_Port_Linux`
+- GitLab: `BENDER_5000/Fido_Port_Linux`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.
