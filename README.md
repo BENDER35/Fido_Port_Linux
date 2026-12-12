@@ -328,3 +328,20 @@ $env:GH_TOKEN = "tu-token-de-github"
 ```
 
 Los repositorios de destino ya vienen configurados en `mirror.json`; también puedes indicarlos con `--repo=owner/name.git`.
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`sign.sh`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/fido-port-linux.cmd` / `windows/fido-port-linux.ps1`, o el lanzador de raíz: `Fido.ps1` | `powershell -ExecutionPolicy Bypass -File windows\fido-port-linux.ps1 --list` · `windows\fido-port-linux.cmd` |
+| Android (APK) | `android/fido-port-linux.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/fido-port-linux.sh` | `bash termux/fido-port-linux.sh --install` · `bash termux/fido-port-linux.sh --list` · `bash termux/fido-port-linux.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/Fido_Port_Linux · GitLab: https://gitlab.com/BENDER_5000/Fido_Port_Linux
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
