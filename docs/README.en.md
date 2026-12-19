@@ -1,5 +1,7 @@
 # Fido_Port_Linux
 
+![Logo](logo.svg)
+
 Project **Fido_Port_Linux**, available for Linux, Windows, Android (APK) and Termux.
 
 - Source: https://github.com/BENDER35/Fido_Port_Linux
